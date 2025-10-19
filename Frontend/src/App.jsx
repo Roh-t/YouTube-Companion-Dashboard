@@ -13,7 +13,7 @@ function App() {
   if (!token) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-gray-100">
-        <a href="http://localhost:5000/api/auth/google" className="bg-red-500 text-white px-6 py-3 rounded-lg">
+        <a href="https://you-tube-companion-dashboard-wine.vercel.app/api/auth/google" className="bg-red-500 text-white px-6 py-3 rounded-lg">
           Login with Google
         </a>
       </div>

@@ -14,7 +14,7 @@ dotenv.config();
 
 const app = express();
 app.use(cors({
-    origin:"http://localhost:5173"
+    origin:"https://you-tube-companion-dashboard-rqwf.vercel.app"
 }));
 app.use(express.json());
 
